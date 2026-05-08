@@ -1,4 +1,4 @@
-const API = "https://task-backend-eh2r.onrender.com/tasks ";
+const API = "https://task-backend-eh2r.onrender.com/tasks";
 let currentFilter = "all";
 
 /* LOAD TASKS FROM DATABASE */
